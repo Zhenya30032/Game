@@ -1,0 +1,103 @@
+/* Загальні стилі */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+/* Шапка і підвал */
+header,
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),url("./Gemini_Generated_Image_2jh4lt2jh4lt2jh4.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 200%;
+}
+
+
+/* Grid-контейнер */
+.poster {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Картки */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Головна подія */
+.card:first-child {
+    grid-column: span 2;
+}
+
+/* Картка займає два рядки */
+
+
+/* Hover-ефект */
+.card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Для великих екранів (додаткове завдання) */
+@media (min-width: 1200px) {
+    .poster {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+.card img{
+width: 100%; 
+border-radius: 10px;
+}
+button {margin-top: 20px;
+    padding:5px 10px;
+    font-size: 15px;
+    background-color: darkblue;
+    color:white;
+    border-radius: 10px;
+    transition: 1s;
+}
+button:hover {
+    background-color: red;
+    color:black;
+    box-shadow: 3px 3px 5px grey;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(0, 0, 0);
+
+}
+
+nav a {
+    display:inline-block;
+    text-decoration: overline;
+    padding:5px 10px;
+     margin: 30px;
+   color: white;
+   font-size: 20px;
+}
+
+nav a:hover {
+    color: red;
+    font-size: 22px;
+    transition: 0.5s;
+}
